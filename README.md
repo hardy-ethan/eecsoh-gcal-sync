@@ -1,5 +1,8 @@
 # EECSOH GCal Sync
 
+> [!IMPORTANT]
+> This repo has been superseded by [eecs281staff/eecsoh-gcal-sync](https://github.com/eecs281staff/eecsoh-gcal-sync).
+
 ## Install
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
